@@ -1,0 +1,9 @@
+# Keep personal configuration and real data out of Git.
+.env
+.env.*
+!.env.example
+credentials*.json
+*.local.json
+execution-data/
+private/
+node_modules/
